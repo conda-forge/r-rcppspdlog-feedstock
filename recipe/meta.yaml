@@ -3,7 +3,7 @@
 
 package:
   name: r-rcppspdlog
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a7687a8ab54dedc9642c16f7611360cc721ef8f170a26e4aa60a17f9650355e7
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
